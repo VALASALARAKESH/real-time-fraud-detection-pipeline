@@ -1,0 +1,29 @@
+{
+  "note": "Logical design only; partition counts, retention and replication require load and recovery testing",
+  "topics": [
+    {
+      "name": "transactions",
+      "key": "transaction_id"
+    },
+    {
+      "name": "enriched-txns",
+      "key": "customer_token"
+    },
+    {
+      "name": "fraud-decisions",
+      "key": "transaction_id"
+    },
+    {
+      "name": "fraud-outcomes",
+      "key": "transaction_id"
+    },
+    {
+      "name": "feature-updates",
+      "key": "entity_token"
+    },
+    {
+      "name": "dead-letter",
+      "key": "event_id"
+    }
+  ]
+}

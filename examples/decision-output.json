@@ -1,0 +1,78 @@
+{
+  "responses": [
+    {
+      "transaction_id": "demo-1",
+      "decision": "APPROVE",
+      "reason": "DEMO_MODEL_VERDICT",
+      "policy_version": "demo-v1",
+      "feature_version": "demo-features-v1",
+      "model_version": "mock-v1",
+      "demo": true
+    },
+    {
+      "transaction_id": "demo-2",
+      "decision": "DECLINE",
+      "reason": "DEMO_POLICY_BLOCK",
+      "policy_version": "demo-v1",
+      "feature_version": null,
+      "model_version": null,
+      "demo": true
+    },
+    {
+      "transaction_id": "demo-3",
+      "decision": "REVIEW",
+      "reason": "DEMO_MODEL_VERDICT",
+      "policy_version": "demo-v1",
+      "feature_version": "demo-features-v1",
+      "model_version": "mock-v1",
+      "demo": true
+    },
+    {
+      "transaction_id": "demo-4",
+      "decision": "DECLINE",
+      "reason": "DEMO_MODEL_VERDICT",
+      "policy_version": "demo-v1",
+      "feature_version": "demo-features-v1",
+      "model_version": "mock-v1",
+      "demo": true
+    },
+    {
+      "transaction_id": "demo-5",
+      "decision": "REVIEW",
+      "reason": "MODEL_UNAVAILABLE",
+      "policy_version": "demo-v1",
+      "feature_version": "demo-features-v1",
+      "model_version": null,
+      "demo": true
+    },
+    {
+      "transaction_id": "demo-6",
+      "decision": "REVIEW",
+      "reason": "FEATURES_UNAVAILABLE_OR_STALE",
+      "policy_version": "demo-v1",
+      "feature_version": null,
+      "model_version": null,
+      "demo": true
+    },
+    {
+      "transaction_id": "demo-7",
+      "decision": "REVIEW",
+      "reason": "POLICY_UNAVAILABLE_OR_REVIEW",
+      "policy_version": "demo-v1",
+      "feature_version": null,
+      "model_version": null,
+      "demo": true
+    },
+    {
+      "decision": "APPROVE",
+      "demo": true,
+      "feature_version": "demo-features-v1",
+      "model_version": "mock-v1",
+      "policy_version": "demo-v1",
+      "reason": "DEMO_MODEL_VERDICT",
+      "transaction_id": "demo-1"
+    }
+  ],
+  "unique_decisions": 7,
+  "outbox_rows": 7
+}

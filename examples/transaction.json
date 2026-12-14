@@ -1,0 +1,7 @@
+{
+  "transaction_id": "demo-1",
+  "amount_minor": 1100,
+  "currency": "USD",
+  "customer_token": "synthetic-1",
+  "event_ts": "2026-01-15T12:00:00Z"
+}
